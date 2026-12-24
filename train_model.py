@@ -12,8 +12,8 @@ print("Dataset Shape:", df.shape)
 print(df.head())
 
 # 2. Basic preprocessing
-# Change target column name if needed
-X = df.drop("Purchased", axis=1)
+# Same two inputs, in the same order, as the form in app.py
+X = df[["Age", "EstimatedSalary"]].to_numpy()
 y = df["Purchased"]
 
 # 3. Train test split
